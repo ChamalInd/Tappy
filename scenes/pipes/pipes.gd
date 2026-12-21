@@ -4,6 +4,8 @@ extends Node2D
 
 const SCROLL_SPEED: float = 120.0
 
+@onready var score_sound: AudioStreamPlayer2D = $ScoreSound
+
 
 func _physics_process(delta: float) -> void:
 	position.x -= SCROLL_SPEED * delta
@@ -24,4 +26,5 @@ func _on_pipe_body_entered(body: Node2D) -> void:
 
 
 func _on_laser_body_entered(body: Node2D) -> void:
+	score_sound.play()
 	print("point earned")

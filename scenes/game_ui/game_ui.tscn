@@ -3,6 +3,8 @@
 [ext_resource type="LabelSettings" uid="uid://c5aaoca8w74ry" path="res://resources/highscore_label.tres" id="1_1i64n"]
 [ext_resource type="Script" uid="uid://chl0lu7vl1f3q" path="res://scenes/game_ui/game_ui.gd" id="1_najyh"]
 [ext_resource type="LabelSettings" uid="uid://caux570quxe4o" path="res://resources/press_label.tres" id="2_najyh"]
+[ext_resource type="LabelSettings" uid="uid://rtvjqq74uqco" path="res://resources/press_jump_label.tres" id="4_2cwxn"]
+[ext_resource type="AudioStream" uid="uid://clmlrf7lii88u" path="res://assets/audio/game_over.wav" id="5_hk0ve"]
 
 [node name="GameUI" type="Control" unique_id=1898815536]
 process_mode = 3
@@ -36,8 +38,26 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="GameOver" type="Label" parent="MarginContainer" unique_id=172720242]
+visible = false
 layout_mode = 2
 text = "GAME OVER"
 label_settings = ExtResource("2_najyh")
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="PressJump" type="Label" parent="MarginContainer" unique_id=1676349969]
+visible = false
+layout_mode = 2
+text = "PRESS JUMP"
+label_settings = ExtResource("4_2cwxn")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GameOverSound" type="AudioStreamPlayer2D" parent="." unique_id=1274858636]
+stream = ExtResource("5_hk0ve")
+
+[node name="GameOverTimer" type="Timer" parent="." unique_id=1415748263]
+wait_time = 2.0
+one_shot = true
+
+[connection signal="timeout" from="GameOverTimer" to="." method="_on_game_over_timer_timeout"]
