@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://c53n7ovtolff7" path="res://assets/background/Parallax0.png" id="1_sul5r"]
 [ext_resource type="PackedScene" uid="uid://bu6g247xbjbdx" path="res://scenes/tappy/tappy.tscn" id="2_7h61r"]
 [ext_resource type="PackedScene" uid="uid://dms402y81minq" path="res://scenes/pipes/pipes.tscn" id="3_0sr1o"]
+[ext_resource type="PackedScene" uid="uid://bcowfqlji4or5" path="res://scenes/game_ui/game_ui.tscn" id="5_lfrn8"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_7h61r"]
 normal = Vector2(0, 1)
@@ -44,5 +45,9 @@ wait_time = 1.2
 autostart = true
 
 [node name="PipesHolder" type="Node" parent="." unique_id=513976588]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=731826824]
+
+[node name="GameUI" parent="CanvasLayer" unique_id=1898815536 instance=ExtResource("5_lfrn8")]
 
 [connection signal="timeout" from="PipesSpawner" to="." method="_on_pipes_spawner_timeout"]

@@ -18,7 +18,8 @@ func _on_timer_timeout() -> void:
 
 
 func _on_pipe_body_entered(body: Node2D) -> void:
-	body.die()
+	if (body is Tappy): 
+		body.die()
 	print("_on_pipe_body_entered: %s %s" % [name, body.name])
 
 
