@@ -2,7 +2,6 @@
 
 [ext_resource type="Texture2D" uid="uid://dnv8ee2jwlg64" path="res://assets/background/Parallax0.png" id="1_sul5r"]
 [ext_resource type="PackedScene" uid="uid://bu6g247xbjbdx" path="res://scenes/tappy/tappy.tscn" id="2_7h61r"]
-[ext_resource type="PackedScene" uid="uid://dms402y81minq" path="res://scenes/pipes/pipes.tscn" id="3_0sr1o"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_7h61r"]
 normal = Vector2(0, 1)
@@ -28,6 +27,3 @@ shape = SubResource("WorldBoundaryShape2D_7h61r")
 [node name="Floor" type="CollisionShape2D" parent="StaticBody2D" unique_id=1288781512]
 position = Vector2(240, 689)
 shape = SubResource("WorldBoundaryShape2D_0sr1o")
-
-[node name="Pipes" parent="." unique_id=1031228187 instance=ExtResource("3_0sr1o")]
-position = Vector2(510, 226)
