@@ -30,4 +30,4 @@ position = Vector2(240, 689)
 shape = SubResource("WorldBoundaryShape2D_0sr1o")
 
 [node name="Pipes" parent="." unique_id=1031228187 instance=ExtResource("3_0sr1o")]
-position = Vector2(283, 204)
+position = Vector2(510, 226)

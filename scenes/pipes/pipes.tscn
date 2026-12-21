@@ -1,9 +1,11 @@
 [gd_scene format=3 uid="uid://dms402y81minq"]
 
+[ext_resource type="Script" uid="uid://c565ts6mlrpbr" path="res://scenes/pipes/pipes.gd" id="1_dq6nu"]
 [ext_resource type="PackedScene" uid="uid://gsjg6ojgmne2" path="res://scenes/laser/laser.tscn" id="1_ls657"]
 [ext_resource type="PackedScene" uid="uid://bpdqkw1xnlnay" path="res://scenes/pipe/pipe.tscn" id="2_dq6nu"]
 
 [node name="Pipes" type="Node2D" unique_id=1031228187]
+script = ExtResource("1_dq6nu")
 
 [node name="Laser" parent="." unique_id=140242579 instance=ExtResource("1_ls657")]
 
@@ -13,3 +15,14 @@ rotation = 3.1415927
 
 [node name="Lower" parent="." unique_id=355187247 instance=ExtResource("2_dq6nu")]
 position = Vector2(0, 70)
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1078654809]
+position = Vector2(69, 0)
+
+[node name="Timer" type="Timer" parent="." unique_id=2007579766]
+wait_time = 15.0
+one_shot = true
+autostart = true
+
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

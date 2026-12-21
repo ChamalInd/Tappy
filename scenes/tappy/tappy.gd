@@ -7,9 +7,11 @@ var _jumped: bool = false
 
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 
+
 func _unhandled_input(event: InputEvent) -> void:
 	if (event.is_action_pressed("Fly")):
 		_jumped = true
+
 
 func _physics_process(delta: float) -> void:
 	velocity.y += _gravity * delta
