@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://gsjg6ojgmne2"]
 
-[ext_resource type="Texture2D" uid="uid://3d4h4qefvv1" path="res://assets/items/laser2.png" id="1_0kheo"]
+[ext_resource type="Texture2D" uid="uid://cdyfp8pw2f4tp" path="res://assets/items/laser2.png" id="1_0kheo"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0jd4a"]
 size = Vector2(8, 183)
@@ -44,6 +44,8 @@ _data = {
 }
 
 [node name="Laser" type="Area2D" unique_id=140242579]
+collision_layer = 0
+collision_mask = 2
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1054005326]
 scale = Vector2(0.7, 8)

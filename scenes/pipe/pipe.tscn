@@ -1,11 +1,13 @@
 [gd_scene format=3 uid="uid://bpdqkw1xnlnay"]
 
-[ext_resource type="Texture2D" uid="uid://v4cob2ps0rne" path="res://assets/items/bar.png" id="1_3x1uc"]
+[ext_resource type="Texture2D" uid="uid://bpii7mnmd7wse" path="res://assets/items/bar.png" id="1_3x1uc"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0jd4a"]
 size = Vector2(17.5, 492)
 
 [node name="Pipe" type="Area2D" unique_id=1073566675]
+collision_layer = 0
+collision_mask = 2
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=199411044]
 scale = Vector2(1.2, 1)
