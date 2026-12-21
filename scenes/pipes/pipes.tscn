@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dms402y81minq"]
+
+[ext_resource type="PackedScene" uid="uid://gsjg6ojgmne2" path="res://scenes/laser/laser.tscn" id="1_ls657"]
+[ext_resource type="PackedScene" uid="uid://bpdqkw1xnlnay" path="res://scenes/pipe/pipe.tscn" id="2_dq6nu"]
+
+[node name="Pipes" type="Node2D" unique_id=1031228187]
+
+[node name="Laser" parent="." unique_id=140242579 instance=ExtResource("1_ls657")]
+
+[node name="Upper" parent="." unique_id=1073566675 instance=ExtResource("2_dq6nu")]
+position = Vector2(0, -70)
+rotation = 3.1415927
+
+[node name="Lower" parent="." unique_id=355187247 instance=ExtResource("2_dq6nu")]
+position = Vector2(0, 70)
