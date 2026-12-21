@@ -31,3 +31,4 @@ func _physics_process(delta: float) -> void:
 
 func die() -> void:
 	get_tree().paused = true
+	SignalHub.emit_tappy_died()
