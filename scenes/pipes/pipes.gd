@@ -1,3 +1,5 @@
+class_name Pipes
+
 extends Node2D
 
 const SCROLL_SPEED: float = 120.0

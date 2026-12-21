@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://bnqilomf5vcb8"]
 
-[ext_resource type="Texture2D" uid="uid://dnv8ee2jwlg64" path="res://assets/background/Parallax0.png" id="1_sul5r"]
+[ext_resource type="Script" uid="uid://dbqwyiyqccuoc" path="res://scenes/game/game.gd" id="1_kelw5"]
+[ext_resource type="Texture2D" uid="uid://c53n7ovtolff7" path="res://assets/background/Parallax0.png" id="1_sul5r"]
 [ext_resource type="PackedScene" uid="uid://bu6g247xbjbdx" path="res://scenes/tappy/tappy.tscn" id="2_7h61r"]
+[ext_resource type="PackedScene" uid="uid://dms402y81minq" path="res://scenes/pipes/pipes.tscn" id="3_0sr1o"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_7h61r"]
 normal = Vector2(0, 1)
@@ -9,6 +11,8 @@ normal = Vector2(0, 1)
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_0sr1o"]
 
 [node name="Game" type="Node" unique_id=1088068266]
+script = ExtResource("1_kelw5")
+pipe_scene = ExtResource("3_0sr1o")
 
 [node name="Parallax0" type="Sprite2D" parent="." unique_id=716970630]
 z_index = 10
@@ -27,3 +31,17 @@ shape = SubResource("WorldBoundaryShape2D_7h61r")
 [node name="Floor" type="CollisionShape2D" parent="StaticBody2D" unique_id=1288781512]
 position = Vector2(240, 689)
 shape = SubResource("WorldBoundaryShape2D_0sr1o")
+
+[node name="UpperMarker" type="Marker2D" parent="." unique_id=1792637828]
+position = Vector2(580, 160)
+
+[node name="LowerMarker" type="Marker2D" parent="." unique_id=625556783]
+position = Vector2(580, 430)
+
+[node name="PipesSpawner" type="Timer" parent="." unique_id=1421250737]
+wait_time = 1.2
+autostart = true
+
+[node name="PipesHolder" type="Node" parent="." unique_id=513976588]
+
+[connection signal="timeout" from="PipesSpawner" to="." method="_on_pipes_spawner_timeout"]
