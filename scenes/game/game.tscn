@@ -35,7 +35,7 @@ position = Vector2(240, 0)
 shape = SubResource("WorldBoundaryShape2D_7h61r")
 
 [node name="Floor" type="CollisionShape2D" parent="StaticBody2D" unique_id=1288781512]
-position = Vector2(243, 659)
+position = Vector2(243, 631)
 shape = SubResource("WorldBoundaryShape2D_0sr1o")
 
 [node name="UpperMarker" type="Marker2D" parent="." unique_id=1792637828]

@@ -4,10 +4,13 @@ extends Control
 @onready var press_jump: Label = $MarginContainer/PressJump
 @onready var game_over_sound: AudioStreamPlayer2D = $GameOverSound
 @onready var game_over_timer: Timer = $GameOverTimer
+@onready var score_label: Label = $MarginContainer/Score
 
 
 func _ready() -> void:
-	SignalHub.tappy_died.connect(game_over)
+	SignalHub.tappy_died.connect(on_game_over)
+	SignalHub.point_scored.connect(on_point_scored)
+	on_point_scored(0)
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -15,7 +18,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		GameManager.load_main_screen()
 	
 	
-func game_over() -> void:
+func on_game_over() -> void:
 	game_over_label.show()
 	game_over_sound.play()
 	game_over_timer.start()
@@ -24,4 +27,8 @@ func game_over() -> void:
 func _on_game_over_timer_timeout() -> void:
 	game_over_label.hide()
 	press_jump.show()
+
+
+func on_point_scored(score: int) -> void:
+	score_label.text = "%04d" % score
 	

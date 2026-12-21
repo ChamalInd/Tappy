@@ -6,6 +6,11 @@ extends Node
 @onready var lower_marker: Marker2D = $LowerMarker
 @onready var pipes_holder: Node = $PipesHolder
 
+
+func _ready() -> void:
+	ScoreManager.reset()
+	spawn_pipes()
+	
 	
 func spawn_pipes() -> void:
 	var new_pipe: Pipes = pipe_scene.instantiate()
