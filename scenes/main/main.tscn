@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bk7wx4bliuk8n"]
 
 [ext_resource type="Texture2D" uid="uid://cx25bvurudfd0" path="res://assets/background/MainScreen.png" id="1_k2fmo"]
+[ext_resource type="Script" uid="uid://covmbg6dslwqi" path="res://scenes/main/main.gd" id="1_ow5a4"]
 [ext_resource type="LabelSettings" uid="uid://nruvqjop4dyw" path="res://resources/title_label.tres" id="2_l3cfh"]
 [ext_resource type="LabelSettings" uid="uid://c5aaoca8w74ry" path="res://resources/highscore_label.tres" id="3_6q06x"]
 [ext_resource type="LabelSettings" uid="uid://caux570quxe4o" path="res://resources/press_label.tres" id="4_l3cfh"]
@@ -51,6 +52,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_ow5a4")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=527864119]
 layout_mode = 1

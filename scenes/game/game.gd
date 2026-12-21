@@ -6,6 +6,13 @@ extends Node
 @onready var lower_marker: Marker2D = $LowerMarker
 @onready var pipes_holder: Node = $PipesHolder
 
+
+
+
+func _unhandled_input(event: InputEvent) -> void:
+	if (event.is_action_pressed("test")):
+		GameManager.load_main_screen()
+
 	
 func spawn_pipes() -> void:
 	var new_pipe: Pipes = pipe_scene.instantiate()
