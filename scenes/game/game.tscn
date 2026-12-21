@@ -1,9 +1,13 @@
 [gd_scene format=3 uid="uid://bnqilomf5vcb8"]
 
 [ext_resource type="Texture2D" uid="uid://dnv8ee2jwlg64" path="res://assets/background/Parallax0.png" id="1_sul5r"]
+[ext_resource type="PackedScene" uid="uid://bu6g247xbjbdx" path="res://Scenes/tappy/tappy.tscn" id="2_7h61r"]
 
 [node name="Game" type="Node" unique_id=1088068266]
 
 [node name="Parallax0" type="Sprite2D" parent="." unique_id=716970630]
 position = Vector2(356, 703)
 texture = ExtResource("1_sul5r")
+
+[node name="Tappy" parent="." unique_id=1214213803 instance=ExtResource("2_7h61r")]
+position = Vector2(38, 280)
