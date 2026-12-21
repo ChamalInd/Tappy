@@ -31,8 +31,8 @@ Fly={
 
 [layer_names]
 
-2d_physics/layer_1="Boundary"
-2d_physics/layer_2="Tappy"
+2d_physics/layer_1="boundary"
+2d_physics/layer_2="tappy"
 
 [physics]
 
