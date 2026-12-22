@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://bk7wx4bliuk8n"]
 
-[ext_resource type="Texture2D" uid="uid://cx25bvurudfd0" path="res://assets/background/MainScreen.png" id="1_k2fmo"]
+[ext_resource type="Texture2D" uid="uid://hr7ncocwdu5i" path="res://assets/background/MainScreen.png" id="1_k2fmo"]
 [ext_resource type="Script" uid="uid://covmbg6dslwqi" path="res://scenes/main/main.gd" id="1_ow5a4"]
 [ext_resource type="LabelSettings" uid="uid://nruvqjop4dyw" path="res://resources/title_label.tres" id="2_l3cfh"]
 [ext_resource type="LabelSettings" uid="uid://c5aaoca8w74ry" path="res://resources/highscore_label.tres" id="3_6q06x"]
 [ext_resource type="LabelSettings" uid="uid://caux570quxe4o" path="res://resources/press_label.tres" id="4_l3cfh"]
-[ext_resource type="AudioStream" uid="uid://cx5dxs483tnn4" path="res://assets/audio/bgm_menu.mp3" id="5_6q06x"]
+[ext_resource type="AudioStream" uid="uid://da3uu2gx5a53l" path="res://assets/audio/bgm_menu.mp3" id="5_6q06x"]
 
 [sub_resource type="Animation" id="Animation_6q06x"]
 length = 0.001

@@ -13,7 +13,7 @@ config_version=5
 config/name="Tappy"
 run/main_scene="uid://bk7wx4bliuk8n"
 config/features=PackedStringArray("4.8", "Forward Plus")
-config/icon="uid://dghtv445ikrlh"
+config/icon="uid://c0ctajkdqxqvk"
 
 [autoload]
 
@@ -25,6 +25,8 @@ LoadingScreen="*uid://1terrn8vuvs5"
 
 window/size/viewport_width=480
 window/size/viewport_height=854
+window/size/window_width_override=960
+window/size/window_height_override=1708
 window/stretch/mode="canvas_items"
 
 [input]
