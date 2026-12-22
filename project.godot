@@ -17,9 +17,9 @@ config/icon="uid://dghtv445ikrlh"
 
 [autoload]
 
-GameManager="*uid://boyug2gl2ybk6"
 SignalHub="*uid://dlin0ryyvllnx"
 ScoreManager="*uid://dlpeu21vfquo2"
+LoadingScreen="*uid://1terrn8vuvs5"
 
 [display]
 

@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://1terrn8vuvs5"]
+
+[ext_resource type="Script" uid="uid://dyghcr4f66xjl" path="res://scenes/loading_screen/loading_screen.gd" id="1_53rj4"]
+[ext_resource type="PackedScene" uid="uid://bnqilomf5vcb8" path="res://scenes/game/game.tscn" id="2_uidx2"]
+[ext_resource type="PackedScene" uid="uid://bk7wx4bliuk8n" path="res://scenes/main/main.tscn" id="3_u2jrd"]
+
+[sub_resource type="Animation" id="Animation_gardl"]
+resource_name = "Fade"
+length = 0.3
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.25, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1), Color(0, 0, 0, 1), Color(0, 0, 0, 0)]
+}
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.15),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"change_next_scene"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_vqw5v"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2o5eh"]
+_data = {
+&"Fade": SubResource("Animation_gardl"),
+&"RESET": SubResource("Animation_vqw5v")
+}
+
+[node name="FadeTransition" type="CanvasLayer" unique_id=399444417]
+process_mode = 3
+layer = 10
+script = ExtResource("1_53rj4")
+GAME = ExtResource("2_uidx2")
+MAIN = ExtResource("3_u2jrd")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=53183179]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2065386032]
+libraries/ = SubResource("AnimationLibrary_2o5eh")

@@ -10,4 +10,4 @@ func _ready() -> void:
 
 func _unhandled_input(event: InputEvent) -> void:
 	if (event.is_action_pressed("Fly")):
-		GameManager.load_game_screen()
+		LoadingScreen.load_game_screen()

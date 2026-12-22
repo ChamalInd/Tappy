@@ -34,6 +34,7 @@ func save_to_file() -> void:
 		return
 	file.store_32(high_score)
 
+
 func load_from_file() -> void:
 	var file = FileAccess.open(SAVE_PATH, FileAccess.READ)
 	if (!file):

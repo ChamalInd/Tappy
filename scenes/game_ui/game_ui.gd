@@ -15,7 +15,7 @@ func _ready() -> void:
 
 func _unhandled_input(event: InputEvent) -> void:
 	if (event.is_action_pressed("Fly") and press_jump.visible):
-		GameManager.load_main_screen()
+		LoadingScreen.load_main_screen()
 	
 	
 func on_game_over() -> void:
